@@ -2,6 +2,9 @@
 
 A professional, responsive, and interactive personal portfolio website for **Muhammad Shayan Aamir**, BS Artificial Intelligence Student at **Sir Syed CASE Institute of Science and Technology**.
 
+**Live Site (GitHub Pages):** https://shayan0012.github.io/Portfolio/  
+**Repository:** https://github.com/shayan0012/Portfolio
+
 ## Highlights
 
 - **Warm, Non-Blue Editorial Palette**: Built with Warm Ivory / Obsidian Charcoal, Forest Emerald, and Brushed Brass accents — including a persistent Light / Dark theme toggle.
