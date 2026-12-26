@@ -12,6 +12,7 @@ A professional, responsive, and interactive personal portfolio website for **Muh
   - Subtle neural node canvas animation in the hero section
   - Cycling role subtitle and scroll-triggered reveal animations
   - Animated BS-AI degree progress tracker (Semester 5 of 8)
+  - Featured **Projects** showcase (**Library Management System** linked to GitHub source & **Banking Management System**) with interactive detail modals
   - Filterable academic focus cards with interactive detail modals
   - Printable/downloadable **Full CV preview modal** (`@media print`)
   - One-click Copy Email / Copy Phone actions with toast feedback

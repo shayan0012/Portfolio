@@ -316,6 +316,33 @@
   // 10. Focus Area Detail Modal
   // ------------------------------------------------------------
   const focusDetails = {
+    library: {
+      eyebrow: 'Project · C++ / File I/O',
+      title: 'Library Management System',
+      summary:
+        'A menu-driven C++ console application built around a Book struct and Library class to manage book inventory cleanly with persistent local storage in library_inventory.txt.',
+      highlights: [
+        'Add Book: captures Book ID, title, author, and quantity into a dynamic std::vector<Book> inventory.',
+        'Search Book: supports lookup by numeric Book ID or exact book title with clear status feedback.',
+        'Display All Books: lists the full catalog of available books in a readable console format.',
+        'Automatic Persistence: loads inventory on startup via std::ifstream and saves updates via std::ofstream.',
+      ],
+      tags: ['C++', 'OOP', 'std::vector', 'File Handling', 'Console App'],
+      repoUrl: 'https://github.com/shayan0012/library-management',
+    },
+    banking: {
+      eyebrow: 'Project · C++ / OOP',
+      title: 'Banking Management System',
+      summary:
+        'A structured C++ management application focused on core banking operations—organizing customer accounts, balance tracking, and transaction workflows through a clean menu-driven interface.',
+      highlights: [
+        'Account Records: structured representation for customer details, account numbers, and balances.',
+        'Deposits & Withdrawals: validated transaction flows preventing invalid amounts or overdraws.',
+        'Balance Inquiry & Display: quick account lookup and formatted summary reporting.',
+        'Designed with modular functions and OOP principles for maintainability and clarity.',
+      ],
+      tags: ['C++', 'OOP', 'Account Management', 'Input Validation'],
+    },
     ml: {
       eyebrow: 'AI & Data · In Progress',
       title: 'Machine Learning Foundations',
@@ -390,11 +417,15 @@
     }
   }
 
-  document.querySelectorAll('.focus-detail-btn').forEach((btn) => {
+  document.querySelectorAll('[data-detail]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const key = btn.getAttribute('data-detail');
       const data = focusDetails[key];
       if (!data || !detailModalContent) return;
+
+      const repoBtn = data.repoUrl
+        ? `<a href="${data.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Source on GitHub</a>`
+        : '';
 
       detailModalContent.innerHTML = `
         <span class="eyebrow">${data.eyebrow}</span>
@@ -407,7 +438,8 @@
           ${data.tags.map((t) => `<span>${t}</span>`).join('')}
         </div>
         <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px;">
-          <a href="#contact" class="btn btn-primary btn-sm" id="modalContactCta">Discuss a Project</a>
+          <a href="#contact" class="btn btn-primary btn-sm" id="modalContactCta">Discuss This Work</a>
+          ${repoBtn}
           <button type="button" class="btn btn-outline btn-sm" data-close-modal>Close</button>
         </div>
       `;

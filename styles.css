@@ -1270,6 +1270,118 @@ ul, ol {
 }
 
 /* ============================================================
+   Featured Projects Section
+   ============================================================ */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  padding: clamp(24px, 3.2vw, 32px);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+
+.project-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 15px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(31, 81, 59, 0.16);
+}
+
+.project-icon.icon-brass {
+  background: var(--brass-soft);
+  color: var(--brass);
+  border-color: rgba(181, 131, 71, 0.25);
+}
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.project-type {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--brass);
+  font-weight: 600;
+}
+
+.project-card h3 {
+  font-size: 1.56rem;
+}
+
+.project-card code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  color: var(--ink);
+}
+
+.project-features {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.project-features li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.project-features li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 6px;
+  margin-top: auto;
+}
+
+/* ============================================================
    Focus Areas / Interactive Filter Grid
    ============================================================ */
 .filter-bar {
@@ -1965,6 +2077,7 @@ ul, ol {
 
   .about-grid,
   .skills-grid,
+  .projects-grid,
   .focus-grid,
   .contact-grid {
     grid-template-columns: 1fr;
@@ -2054,6 +2167,7 @@ ul, ol {
 
   .timeline-card,
   .skills-panel,
+  .project-card,
   .focus-card,
   .degree-progress {
     padding: 20px;
